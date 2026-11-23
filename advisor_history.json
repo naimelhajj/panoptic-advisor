@@ -2738,8 +2738,10 @@
         "action_class": "action-call",
         "price": 102.86,
         "rsi": 68.6,
-        "status": "OPEN",
-        "starred": true
+        "status": "CLOSED",
+        "starred": true,
+        "exit_date": "2026-11-23",
+        "exit_price": 99.94
     },
     {
         "date": "2026-11-16",
@@ -2748,8 +2750,10 @@
         "action_class": "action-call",
         "price": 301.53,
         "rsi": 33.6,
-        "status": "OPEN",
-        "starred": true
+        "status": "CLOSED",
+        "starred": true,
+        "exit_date": "2026-11-23",
+        "exit_price": 266.22
     },
     {
         "date": "2026-11-17",
@@ -2758,8 +2762,10 @@
         "action_class": "action-call",
         "price": 333.4,
         "rsi": 47.7,
-        "status": "OPEN",
-        "starred": true
+        "status": "CLOSED",
+        "starred": true,
+        "exit_date": "2026-11-23",
+        "exit_price": 304.41
     },
     {
         "date": "2026-11-17",
@@ -2768,8 +2774,10 @@
         "action_class": "action-call",
         "price": 223.21,
         "rsi": 22.7,
-        "status": "OPEN",
-        "starred": true
+        "status": "CLOSED",
+        "starred": true,
+        "exit_date": "2026-11-23",
+        "exit_price": 229.44
     },
     {
         "date": "2026-11-18",
@@ -2778,8 +2786,10 @@
         "action_class": "action-call",
         "price": 341.6,
         "rsi": 47.3,
-        "status": "OPEN",
-        "starred": true
+        "status": "CLOSED",
+        "starred": true,
+        "exit_date": "2026-11-23",
+        "exit_price": 304.41
     },
     {
         "date": "2026-11-18",
@@ -2788,8 +2798,10 @@
         "action_class": "action-call",
         "price": 219.58,
         "rsi": 22.1,
-        "status": "OPEN",
-        "starred": true
+        "status": "CLOSED",
+        "starred": true,
+        "exit_date": "2026-11-23",
+        "exit_price": 229.44
     },
     {
         "date": "2026-11-19",
@@ -2828,6 +2840,26 @@
         "action_class": "action-call",
         "price": 629.34,
         "rsi": 46.0,
+        "status": "OPEN",
+        "starred": true
+    },
+    {
+        "date": "2026-11-23",
+        "ticker": "PANW",
+        "action": "BUY CALLS (3%)",
+        "action_class": "action-call",
+        "price": 343.32,
+        "rsi": 47.4,
+        "status": "OPEN",
+        "starred": true
+    },
+    {
+        "date": "2026-11-23",
+        "ticker": "ULTA",
+        "action": "BUY CALLS (3%)",
+        "action_class": "action-call",
+        "price": 615.74,
+        "rsi": 42.7,
         "status": "OPEN",
         "starred": true
     }
