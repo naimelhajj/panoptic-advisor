@@ -3074,8 +3074,10 @@
         "action_class": "action-call",
         "price": 461.91,
         "rsi": 82.2,
-        "status": "OPEN",
-        "starred": true
+        "status": "CLOSED",
+        "starred": true,
+        "exit_date": "2026-12-09",
+        "exit_price": 471.11
     },
     {
         "date": "2026-12-04",
@@ -3084,8 +3086,10 @@
         "action_class": "action-call",
         "price": 636.45,
         "rsi": 44.3,
-        "status": "OPEN",
-        "starred": true
+        "status": "CLOSED",
+        "starred": true,
+        "exit_date": "2026-12-09",
+        "exit_price": 662.44
     },
     {
         "date": "2026-12-07",
@@ -3124,6 +3128,26 @@
         "action_class": "action-call",
         "price": 245.47,
         "rsi": 57.0,
+        "status": "OPEN",
+        "starred": true
+    },
+    {
+        "date": "2026-12-09",
+        "ticker": "AVGO",
+        "action": "BUY CALLS (3%)",
+        "action_class": "action-call",
+        "price": 312.04,
+        "rsi": 41.1,
+        "status": "OPEN",
+        "starred": true
+    },
+    {
+        "date": "2026-12-09",
+        "ticker": "CRWD",
+        "action": "BUY CALLS (3%)",
+        "action_class": "action-call",
+        "price": 257.23,
+        "rsi": 61.3,
         "status": "OPEN",
         "starred": true
     }
