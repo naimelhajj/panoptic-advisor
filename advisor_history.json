@@ -3150,5 +3150,25 @@
         "rsi": 61.3,
         "status": "OPEN",
         "starred": true
+    },
+    {
+        "date": "2026-12-10",
+        "ticker": "PANW",
+        "action": "BUY CALLS (3%)",
+        "action_class": "action-call",
+        "price": 455.87,
+        "rsi": 76.4,
+        "status": "OPEN",
+        "starred": true
+    },
+    {
+        "date": "2026-12-10",
+        "ticker": "ULTA",
+        "action": "BUY CALLS (3%)",
+        "action_class": "action-call",
+        "price": 657.96,
+        "rsi": 53.0,
+        "status": "OPEN",
+        "starred": true
     }
 ]
