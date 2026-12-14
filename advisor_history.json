@@ -3098,8 +3098,10 @@
         "action_class": "action-call",
         "price": 466.61,
         "rsi": 82.7,
-        "status": "OPEN",
-        "starred": true
+        "status": "CLOSED",
+        "starred": true,
+        "exit_date": "2026-12-14",
+        "exit_price": 439.82
     },
     {
         "date": "2026-12-07",
@@ -3108,8 +3110,10 @@
         "action_class": "action-call",
         "price": 673.89,
         "rsi": 54.3,
-        "status": "OPEN",
-        "starred": true
+        "status": "CLOSED",
+        "starred": true,
+        "exit_date": "2026-12-14",
+        "exit_price": 637.04
     },
     {
         "date": "2026-12-08",
@@ -3118,8 +3122,10 @@
         "action_class": "action-call",
         "price": 310.22,
         "rsi": 43.3,
-        "status": "OPEN",
-        "starred": true
+        "status": "CLOSED",
+        "starred": true,
+        "exit_date": "2026-12-14",
+        "exit_price": 350.8
     },
     {
         "date": "2026-12-08",
@@ -3128,8 +3134,10 @@
         "action_class": "action-call",
         "price": 245.47,
         "rsi": 57.0,
-        "status": "OPEN",
-        "starred": true
+        "status": "CLOSED",
+        "starred": true,
+        "exit_date": "2026-12-14",
+        "exit_price": 231.4
     },
     {
         "date": "2026-12-09",
@@ -3138,8 +3146,10 @@
         "action_class": "action-call",
         "price": 312.04,
         "rsi": 41.1,
-        "status": "OPEN",
-        "starred": true
+        "status": "CLOSED",
+        "starred": true,
+        "exit_date": "2026-12-14",
+        "exit_price": 350.8
     },
     {
         "date": "2026-12-09",
@@ -3148,8 +3158,10 @@
         "action_class": "action-call",
         "price": 257.23,
         "rsi": 61.3,
-        "status": "OPEN",
-        "starred": true
+        "status": "CLOSED",
+        "starred": true,
+        "exit_date": "2026-12-14",
+        "exit_price": 231.4
     },
     {
         "date": "2026-12-10",
@@ -3188,6 +3200,26 @@
         "action_class": "action-call",
         "price": 636.55,
         "rsi": 52.2,
+        "status": "OPEN",
+        "starred": true
+    },
+    {
+        "date": "2026-12-14",
+        "ticker": "MDT",
+        "action": "BUY CALLS (3%)",
+        "action_class": "action-call",
+        "price": 91.3,
+        "rsi": 26.4,
+        "status": "OPEN",
+        "starred": true
+    },
+    {
+        "date": "2026-12-14",
+        "ticker": "VEEV",
+        "action": "BUY CALLS (3%)",
+        "action_class": "action-call",
+        "price": 264.62,
+        "rsi": 48.6,
         "status": "OPEN",
         "starred": true
     }
