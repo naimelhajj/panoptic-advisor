@@ -3194,8 +3194,10 @@
         "action_class": "action-call",
         "price": 439.12,
         "rsi": 68.0,
-        "status": "OPEN",
-        "starred": true
+        "status": "CLOSED",
+        "starred": true,
+        "exit_date": "2026-12-16",
+        "exit_price": NaN
     },
     {
         "date": "2026-12-11",
@@ -3204,8 +3206,10 @@
         "action_class": "action-call",
         "price": 636.55,
         "rsi": 52.2,
-        "status": "OPEN",
-        "starred": true
+        "status": "CLOSED",
+        "starred": true,
+        "exit_date": "2026-12-16",
+        "exit_price": NaN
     },
     {
         "date": "2026-12-14",
